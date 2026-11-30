@@ -77,5 +77,9 @@
       "heure": "19:30",
       "remarque": "Démontage"
     }
-  ]
+  ],
+  "affiche": {
+    "fichier": "spectacles/2027/tais-toi-et-rame/affiche.jpg",
+    "alt": "Affiche de la pièce représentant une barque et 2 silhouettes d'hommes entourant une femme ligottée"
+  }
 }
