@@ -8,6 +8,7 @@
   "periode": "février 2027",
   "aLAffiche": true,
   "resume": "Une comédie déjantée de Bernard Granger, mise en scène par Virginie Hugo.",
+  "billetterie": "https://infomaniak.events/fr-ch/theatre/tais-toi-et-rame/3796f9d5-32b9-4540-8db2-18cfdce23aed/events/404393",
   "texte": [
     "Une comédie de Bernard Granger, mise en scène par Virginie Hugo.",
     "Le grand spectacle de la saison 2027 se jouera en février à la salle de l'Union.",
@@ -44,7 +45,7 @@
     },
     {
       "date": "2027-02-28",
-      "heure": "19:30"
+      "heure": "17:00"
     },
     {
       "date": "2027-03-05",
@@ -56,7 +57,7 @@
     },
     {
       "date": "2027-03-07",
-      "heure": "19:30"
+      "heure": "17:00"
     },
     {
       "date": "2027-03-11",
