@@ -21,21 +21,6 @@
   ],
   "dates": [
     {
-      "date": "2027-02-17",
-      "heure": "19:30",
-      "remarque": "Montage"
-    },
-    {
-      "date": "2027-02-19",
-      "heure": "19:30",
-      "remarque": "Montage"
-    },
-    {
-      "date": "2027-02-24",
-      "heure": "19:30",
-      "remarque": "Répétition générale"
-    },
-    {
       "date": "2027-02-26",
       "heure": "19:30"
     },
@@ -66,11 +51,6 @@
     {
       "date": "2027-03-12",
       "heure": "19:30"
-    },
-    {
-      "date": "2027-03-13",
-      "heure": "19:30",
-      "remarque": "Démontage"
     }
   ],
   "affiche": {
